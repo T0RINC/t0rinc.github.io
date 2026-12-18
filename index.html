@@ -7,7 +7,7 @@
 <meta name="description" content="Thanks for playing. All of Torin's daily trivia games.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Shrikhand&family=Anton&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Shrikhand&family=Anton&family=Press+Start+2P&family=VT323&family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--bone:#efece5;--ink:#141414;--muted:#7d7a73;--rule:#cfcac0;--sage:#8a9785}
 *{box-sizing:border-box}
@@ -37,6 +37,10 @@ a.game:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .geoly .tag{font:21px/1 VT323,monospace;color:#c9b8ff}
 .geoly .arrow{color:#7dffb2;font-family:VT323,monospace;font-size:28px}
 
+.darwin{background:#f4ecd9;color:#2a2119;border:1px solid #2a2119;box-shadow:inset 0 0 0 3px #f4ecd9,inset 0 0 0 4px #2a2119}
+.darwin .name{font:44px/1 "IM Fell English",Georgia,serif}
+.darwin .tag{font:italic 17px "EB Garamond",Georgia,serif;color:#7a6d5c}
+.darwin .arrow{color:#9b3423;font:26px "IM Fell English",Georgia,serif}
 .soon{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:22px;border:1px solid var(--rule);color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-stretch:115%}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
 footer b{font-weight:800;font-stretch:125%;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
@@ -58,7 +62,11 @@ footer span{font-size:11px;letter-spacing:.3em;color:var(--muted)}
 <span><p class="name">Geoly</p><p class="tag">Daily geology trivia</p></span>
 <span class="arrow" aria-hidden="true">&gt;</span>
 </a>
-<div class="soon"><span>03</span><span>More on the way</span></div>
+<a class="game darwin" href="https://t0rinc.github.io/darwin/">
+<span class="no">03</span>
+<span><p class="name">Darwin</p><p class="tag">Daily natural history trivia</p></span>
+<span class="arrow" aria-hidden="true">❧</span>
+</a>
 </div>
 <footer><b>Torin says hi</b><span>2026</span></footer>
 </div>
