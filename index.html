@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Torin says hi</title>
+<meta name="description" content="Thanks for playing. All of Torin's daily trivia games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Shrikhand&family=Anton&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--bone:#efece5;--ink:#141414;--muted:#7d7a73;--rule:#cfcac0;--sage:#8a9785}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bone);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:620px;margin:0 auto;padding:28px 22px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;font-stretch:125%;padding-bottom:18px;border-bottom:1px solid var(--ink)}
+.top span:last-child{color:var(--muted);letter-spacing:.2em}
+h1{font-weight:800;font-stretch:125%;text-transform:uppercase;font-size:clamp(34px,9vw,56px);line-height:.95;letter-spacing:-.01em;margin:64px 0 0}
+.label{font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-stretch:115%;color:var(--muted);margin:56px 0 14px;display:flex;align-items:center;gap:14px}
+.label::after{content:"";flex:1;height:1px;background:var(--rule)}
+.games{display:grid;gap:14px}
+a.game{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;text-decoration:none;padding:24px 22px;border-radius:2px;transition:transform .2s ease}
+a.game:hover,a.game:focus-visible{transform:translateX(4px)}
+a.game:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.no{font-size:11px;font-weight:600;letter-spacing:.2em;font-stretch:115%;opacity:.6}
+.name{margin:0}
+.tag{margin:6px 0 0}
+.arrow{font-size:20px}
+
+/* Each game keeps its own look */
+.huez{background:#fbf3e4;color:#16213a}
+.huez .name{font:40px/1 Shrikhand,Georgia,serif;text-shadow:2px 2px 0 #c8412b}
+.huez .tag{font:13px Anton,Impact,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.huez .arrow{color:#c8412b}
+.geoly{background:#140a24;color:#f1e9ff}
+.geoly .name{font:24px/1.2 "Press Start 2P",monospace;color:#ff4fa3;text-shadow:3px 3px 0 #7dffb2}
+.geoly .tag{font:21px/1 VT323,monospace;color:#c9b8ff}
+.geoly .arrow{color:#7dffb2;font-family:VT323,monospace;font-size:28px}
+
+.soon{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:22px;border:1px solid var(--rule);color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-stretch:115%}
+footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+footer b{font-weight:800;font-stretch:125%;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+footer span{font-size:11px;letter-spacing:.3em;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><span>Torin says hi</span><span>Daily trivia</span></div>
+<h1>Thanks for<br>playing.</h1>
+<p class="label">Here are all my games</p>
+<div class="games">
+<a class="game huez" href="https://t0rinc.github.io/huez/">
+<span class="no">01</span>
+<span><p class="name">Huez</p><p class="tag">Daily pro cycling trivia</p></span>
+<span class="arrow" aria-hidden="true">→</span>
+</a>
+<a class="game geoly" href="https://t0rinc.github.io/geoly/">
+<span class="no">02</span>
+<span><p class="name">Geoly</p><p class="tag">Daily geology trivia</p></span>
+<span class="arrow" aria-hidden="true">&gt;</span>
+</a>
+<div class="soon"><span>03</span><span>More on the way</span></div>
+</div>
+<footer><b>Torin says hi</b><span>2026</span></footer>
+</div>
+</body>
+</html>
